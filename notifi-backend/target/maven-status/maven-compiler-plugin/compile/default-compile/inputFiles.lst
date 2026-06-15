@@ -1,0 +1,14 @@
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\controller\UploadController.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\NotifiApplication.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\service\GridFSService.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\repository\UserRepository.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\controller\AuthController.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\model\Review.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\config\SecurityConfig.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\config\MongoConfig.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\dto\LoginRequest.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\dto\SignUpRequest.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\model\Resource.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\model\User.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\repository\ResourceRepository.java
+C:\Users\avina\Desktop\project\NOTIFI_Project-main\notifi-backend\src\main\java\com\notifi\service\UserService.java

@@ -1,0 +1,7 @@
+com\notifi\controller\AuthController.class
+com\notifi\NotifiApplication.class
+com\notifi\dto\LoginRequest.class
+com\notifi\dto\SignUpRequest.class
+com\notifi\repository\UserRepository.class
+com\notifi\service\UserService.class
+com\notifi\model\User.class
